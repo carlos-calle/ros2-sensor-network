@@ -1,0 +1,11 @@
+# Archivos y carpetas de compilación
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Datos generados
+data/*.png
+
+# Archivos temporales
+*.pyc
+__pycache__/
