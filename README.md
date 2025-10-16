@@ -117,7 +117,7 @@ docker rmi ros2_sensor_image
 
 ## 📄 Licencia
 
-MIT .
+MIT
 
 ---
 
